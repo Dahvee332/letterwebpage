@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Letter to Franz</title>
+  <title>ETECH WEBPAGE</title>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
   <style>
     body {
@@ -68,7 +68,6 @@
       text-indent: 0;
     }
 
-    /* COOL Animation */
     .cool-anim {
       display: block;
       animation: coolEffect 1.5s ease forwards;
@@ -92,7 +91,6 @@
       }
     }
 
-    /* Arlott image (starts fixed on right) */
     .side-img {
       display: none;
       position: fixed;
@@ -113,7 +111,7 @@
   </style>
 </head>
 <body>
-  <button class="envelope-btn" id="envelopeBtn">📩 Open this wonderful message</button>
+  <button class="envelope-btn" id="envelopeBtn"> Open this wonderful message</button>
 
   <div class="letter" id="letter">
     <p>Dear Skibidi Franz,</p>
@@ -145,7 +143,6 @@
   <img src="arlott.jpg" alt="Arlott Picture" class="side-img" id="sideImg">
 
   <script>
-    // envelope / letter logic (3 clicks, teleporting)
     let clickCount = 0;
     const envelopeBtn = document.getElementById("envelopeBtn");
     const letter = document.getElementById("letter");
@@ -166,7 +163,6 @@
       }
     });
 
-    // DRAGGABLE Arlott: use pointer events (works for mouse + touch)
     let isDragging = false;
     let pointerId = null;
     let shiftX = 0, shiftY = 0;
@@ -247,3 +243,4 @@
   </script>
 </body>
 </html>
+
